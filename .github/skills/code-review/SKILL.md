@@ -90,7 +90,7 @@ so that adding a case is a new entry rather than an edit to the dispatcher. Flag
 
 ## Tests
 
-There is no automated test suite. Verification is building both configurations and running the console harness against a Modbus TCP simulator: enter test values, confirm the registers hold what was written, and simulate a slave error to confirm the exception message carries the code in decimal and hex.
+There is no automated test suite. Verification is building all four solution configurations (Debug and Release, x86 and x64) and running the console harness (Debug|x86 only) against a Modbus TCP simulator: enter test values, confirm the registers hold what was written, and simulate a slave error to confirm the exception message carries the code in decimal and hex.
 
 ## Documentation and change control
 
