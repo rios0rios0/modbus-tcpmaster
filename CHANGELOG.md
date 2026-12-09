@@ -22,6 +22,13 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-09
+
+### Changed
+
+- changed the verification step of `.github/skills/code-review/SKILL.md` to require building all four solution configurations, matching its own project-file rule, and to note that only Debug|x86 builds the console harness
+- updated the shared ignore rules of `rios0rios0/pipelines` in `.gitignore`
+
 ## [0.5.2] - 2026-11-04
 
 ### Changed

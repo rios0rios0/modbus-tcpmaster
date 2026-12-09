@@ -1,3 +1,0 @@
-kind: 'Changed'
-body: 'changed the verification step of `.github/skills/code-review/SKILL.md` to require building all four solution configurations, matching its own project-file rule, and to note that only Debug|x86 builds the console harness'
-time: '2026-12-07T09:07:24.188412341Z'
