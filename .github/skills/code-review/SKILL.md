@@ -154,7 +154,8 @@ See [Security](https://github.com/rios0rios0/guide/wiki/Security).
 A review that raises noise gets ignored. Do not report these:
 
 - The C++/CLI managed-native mixture — it is the project's chosen model.
-- The absence of `make`, lint, or CI tooling.
+- The absence of `make`, lint, or a build/compile CI job — the workflows under
+  `.github/workflows/` run PR checks, release, and Claude review, not builds.
 - Anything the guide does not require and this file does not list, unless it is a genuine correctness or security defect — say so plainly and label it a Suggestion.
 
 ## Review output format
