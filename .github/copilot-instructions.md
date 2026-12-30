@@ -9,6 +9,7 @@
 ```
 modbus-tcpmaster/
 ├── .github/
+│   ├── CODEOWNERS                # Owner review required on every path
 │   ├── copilot-instructions.md   # This file
 │   ├── skills/
 │   │   └── code-review/
@@ -142,7 +143,7 @@ There is no automated test suite. Validation is done manually:
    ```
 2. Open `ModbusTCPMaster.sln` in Visual Studio and make your changes.
 3. Build and test manually (see above).
-4. Commit with a conventional commit message, e.g. `feat: add read multiple registers support`.
+4. Commit as `type(scope): message` in simple past tense, e.g. `feat(modbus): added read multiple registers support`.
 5. Open a pull request against `main`.
 
 ## Common Tasks
